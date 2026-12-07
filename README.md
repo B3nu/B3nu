@@ -10,14 +10,7 @@
 
 &#x20; \<img src="[https://komarev.com/ghpvc/?username=b3nu&label=PROFILE%20VIEWS&color=2563EB&style=flat-square](https://komarev.com/ghpvc/?username=b3nu\&label=PROFILE%20VIEWS\&color=2563EB\&style=flat-square)" alt="Profile views"/>
 
-&#x20; \<p>
-&#x20;   \<a href="[https://malekbenchikha.netlify.app/](https://malekbenchikha.netlify.app/)">
-&#x20;     \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio"/>
-&#x20;   \</a>
-&#x20;   \<a href="mailto\:malekbenchikha33\@gmail.com">
-&#x20;     \<img src="[https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
-&#x20;   \</a>
-&#x20; \</p>
+&#x20; \<p>     \<a href="[https://malekbenchikha.netlify.app/](https://malekbenchikha.netlify.app/)">       \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio"/>     \</a>     \<a href="mailto\:malekbenchikha33\@gmail.com">       \<img src="[https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>     \</a>   \</p>
 
 \</div>
 
@@ -51,17 +44,7 @@
 
 ## 🌐 Connect With Me
 
-\<p align="left">
-&#x20; \<a href="[https://codepen.io/malek-bch](https://codepen.io/malek-bch)" target="\_blank">
-&#x20;   \<img src="[https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg](https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg)" width="35" height="35" alt="CodePen"/>
-&#x20; \</a>
-&#x20; \<a href="[https://stackoverflow.com/users/1781424/33363270](https://stackoverflow.com/users/1781424/33363270)" target="\_blank">
-&#x20;   \<img src="[https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg](https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg)" width="35" height="35" alt="Stack Overflow"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.leetcode.com/b3nu](https://www.leetcode.com/b3nu)" target="\_blank">
-&#x20;   \<img src="[https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg](https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg)" width="35" height="35" alt="LeetCode"/>
-&#x20; \</a>
-\</p>
+\<p align="left">   \<a href="[https://codepen.io/malek-bch](https://codepen.io/malek-bch)" target="\_blank">     \<img src="[https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg](https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg)" width="35" height="35" alt="CodePen"/>   \</a>   \<a href="[https://stackoverflow.com/users/1781424/33363270](https://stackoverflow.com/users/1781424/33363270)" target="\_blank">     \<img src="[https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg](https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg)" width="35" height="35" alt="Stack Overflow"/>   \</a>   \<a href="[https://www.leetcode.com/b3nu](https://www.leetcode.com/b3nu)" target="\_blank">     \<img src="[https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg](https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg)" width="35" height="35" alt="LeetCode"/>   \</a> \</p>
 
 ---
 
