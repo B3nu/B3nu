@@ -110,4 +110,34 @@
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" width="35" height="35" alt="Stack Overflow"/>
   </a>
   <a href="https://www.leetcode.com/b3nu" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" width="35" height="35" alt="
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" width="35" height="35" alt="LeetCode"/>
+  </a>
+</p>
+
+---
+
+## 🔥 GitHub Contribution Streak
+
+<div align="center">
+
+  <img src="https://streak-stats.demolab.com?user=b3nu&theme=tokyonight&hide_border=true" width="70%" alt="GitHub contribution streak"/>
+
+</div>
+
+---
+
+## ☕ Support My Work
+
+<p align="left">
+  <a href="https://buymeacoffee.com/b3nu">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="Buy Me a Coffee"/>
+  </a>
+</p>
+
+<div align="center">
+
+  **Building. Learning. Experimenting.**
+
+  *Always curious about what's possible.*
+
+</div>
