@@ -1,0 +1,3 @@
+[build]
+  publish = "public"
+  command = "echo 'Deploying the prebuilt Malek Ben Chikha portfolio'"
